@@ -1,7 +1,7 @@
 pytest
 httpx>=0.29.0
 
-boto3~=1.44.11
+boto3~=1.44.17
 
 cachetools~=7.3.5
 setuptools~=84.2.1
