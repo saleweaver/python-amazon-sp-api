@@ -1,3 +1,27 @@
+## v2.1.48 - 2026-12-05
+## Version 2.1.48
+
+### Relevant Changes
+- **Documentation**:
+  - Updated `sphinx-toolbox` dependency to version 4.4.0 in `requirements.txt` to incorporate the latest documentation features and improvements.
+
+### Internal
+- **Version Update**:
+  - Incremented package version to 2.1.48.
+
+### Diagram of Documentation Dependency Update Process
+```mermaid
+graph TD;
+    A[Check Documentation Dependencies] --> B{Identify Outdated Versions};
+    B -->|Outdated| C[Update Documentation Dependency Version];
+    C --> D[Build Documentation];
+    D -->|Successful| E[Deploy Updated Documentation];
+    D -->|Failed| F[Resolve Build Issues];
+    F --> D;
+```
+
+These updates ensure the documentation remains current with the latest tools, enhancing clarity and usability for developers.
+
 ## v2.1.47 - 2026-12-05
 ## Version 2.1.47
 
