@@ -1,3 +1,27 @@
+## v2.1.47 - 2026-12-05
+## Version 2.1.47
+
+### Relevant Changes
+- **Dependencies**:
+  - Updated `httpx` dependency to version 0.29.0 to ensure compatibility with the latest features and security improvements.
+
+### Internal
+- **Version Update**:
+  - Incremented package version to 2.1.47.
+
+### Diagram of Dependency Update Process
+```mermaid
+graph TD;
+    A[Check Current Dependencies] --> B{Identify Outdated Versions};
+    B -->|Outdated| C[Update Dependency Version];
+    C --> D[Run Tests];
+    D -->|Pass| E[Deploy New Version];
+    D -->|Fail| F[Fix Issues];
+    F --> D;
+```
+
+These updates ensure the package remains up-to-date with the latest dependency versions, enhancing stability and performance.
+
 ## v2.1.46 - 2026-11-28
 ## Version 2.1.46
 
