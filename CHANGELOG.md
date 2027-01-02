@@ -1,3 +1,27 @@
+## v2.1.51 - 2027-01-02
+## Version 2.1.51
+
+### Relevant Changes
+- **Dependencies**:
+  - Updated `cachetools` dependency to version 7.3.6 in both `requirements.txt` and `docs/requirements.txt` to incorporate the latest enhancements and bug fixes.
+
+### Internal
+- **Version Update**:
+  - Incremented package version to 2.1.51.
+
+### Diagram of Dependency Update Process
+```mermaid
+graph TD;
+    A[Check Project Dependencies] --> B{Identify Outdated Versions};
+    B -->|Outdated| C[Update Dependency Version];
+    C --> D[Test Compatibility];
+    D -->|Successful| E[Deploy Updated Package];
+    D -->|Failed| F[Resolve Compatibility Issues];
+    F --> D;
+```
+
+These updates ensure the package remains up-to-date with the latest `cachetools` improvements, maintaining optimal performance and reliability.
+
 ## v2.1.50 - 2026-12-05
 ## Version 2.1.50
 
