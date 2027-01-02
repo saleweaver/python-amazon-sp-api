@@ -3,7 +3,7 @@ httpx>=0.29.0
 
 boto3~=1.44.17
 
-cachetools~=7.3.5
+cachetools~=7.3.6
 setuptools~=84.2.1
 pytz~=2026.6
 confuse~=2.3.1
