@@ -1,3 +1,27 @@
+## v2.1.52 - 2027-01-02
+## Version 2.1.52
+
+### Relevant Changes
+- **Dependencies**:
+  - Updated `boto3` dependency to version 1.45.10 in both `requirements.txt` and `docs/requirements.txt` to leverage the latest features and improvements.
+
+### Internal
+- **Version Update**:
+  - Incremented package version to 2.1.52.
+
+### Diagram of Dependency Update Process
+```mermaid
+graph TD;
+    A[Check Project Dependencies] --> B{Identify Outdated Versions};
+    B -->|Outdated| C[Update Dependency Version];
+    C --> D[Test Compatibility];
+    D -->|Successful| E[Deploy Updated Package];
+    D -->|Failed| F[Resolve Compatibility Issues];
+    F --> D;
+```
+
+These updates ensure the package remains compatible with the latest `boto3` features, enhancing functionality and stability.
+
 ## v2.1.51 - 2027-01-02
 ## Version 2.1.51
 
